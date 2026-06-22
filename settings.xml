@@ -1,0 +1,35 @@
+<settings>
+
+<servers>
+  <server>
+    <id>shakildevops-shakil-devops-cicd</id>
+    <username>aws</username>
+    <password>${env.CODEARTIFACT_AUTH_TOKEN}</password>
+  </server>
+</servers>
+
+<profiles>
+  <profile>
+    <id>shakildevops-shakil-devops-cicd</id>
+    <activation>
+      <activeByDefault>true</activeByDefault>
+    </activation>
+    <repositories>
+      <repository>
+        <id>shakildevops-shakil-devops-cicd</id>
+        <url>https://shakildevops-616150220427.d.codeartifact.ap-southeast-2.amazonaws.com/maven/shakil-devops-cicd/</url>
+      </repository>
+    </repositories>
+  </profile>
+</profiles>
+
+<mirrors>
+  <mirror>
+    <id>shakildevops-shakil-devops-cicd</id>
+    <name>shakildevops-shakil-devops-cicd</name>
+    <url>https://shakildevops-616150220427.d.codeartifact.ap-southeast-2.amazonaws.com/maven/shakil-devops-cicd/</url>
+    <mirrorOf>*</mirrorOf>
+  </mirror>
+</mirrors>
+
+</settings>
